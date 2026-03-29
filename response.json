@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": {
+    "stores": [
+      {
+        "id": "metro_001",
+        "name": "METRO",
+        "logo_url": "https://cdn.petrushka-green.ru/logos/metro.png",
+        "delivery_info": {
+          "type": "standard",
+          "nearest_slot": "2026-03-29T21:00:00+03:00",
+          "nearest_slot_text": "сегодня 21:00-23:00"
+        },
+        "external_url": "https://metro-cc.ru/shop/petrushka",
+        "action_type": "deeplink"
+      },
+      {
+        "id": "ashan_002",
+        "name": "Ашан",
+        "logo_url": "https://cdn.petrushka-green.ru/logos/ashan.png",
+        "delivery_info": {
+          "type": "standard",
+          "nearest_slot": "2026-03-29T18:00:00+03:00",
+          "nearest_slot_text": "сегодня 18:00-20:00"
+        },
+        "external_url": "https://ashan.ru/petrushka",
+        "action_type": "deeplink"
+      },
+      {
+        "id": "vkusvill_003",
+        "name": "ВкусВилл",
+        "logo_url": "https://cdn.petrushka-green.ru/logos/vkusvill.png",
+        "delivery_info": {
+          "type": "express",
+          "delivery_time_minutes": 20,
+          "delivery_time_max_minutes": 60,
+          "nearest_slot_text": "от 20 до 60 минут"
+        },
+        "external_url": "https://vkusvill.ru/goods/petrushka",
+        "action_type": "deeplink"
+      },
+      {
+        "id": "victoria_004",
+        "name": "ВИКТОРИЯ",
+        "logo_url": "https://cdn.petrushka-green.ru/logos/victoria.png",
+        "delivery_info": {
+          "type": "standard",
+          "nearest_slot": "2026-03-29T17:00:00+03:00",
+          "nearest_slot_text": "сегодня 17:00-19:00"
+        },
+        "external_url": "https://victoria.ru/catalog/petrushka",
+        "action_type": "deeplink"
+      }
+    ]
+  }
+}
